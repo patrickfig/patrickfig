@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1820, O navio baleeiro Essex afunda depois do ataque de uma cachalote de 80 toneladas, a 3 200 Km da costa ocidental da América do Sul.
+> Em 2006, O político libanês anti-sírio e ministro do governo Pierre Amine Gemayel é assassinado no subúrbio de Beirute.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Essex (baleeiro)) • Atualizado 2026-11-20</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Pierre Amine Gemayel) • Atualizado 2026-11-21</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
