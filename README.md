@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 2006, O político libanês anti-sírio e ministro do governo Pierre Amine Gemayel é assassinado no subúrbio de Beirute.
+> Em 1988, Assassinato de Gordon Church.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Pierre Amine Gemayel) • Atualizado 2026-11-21</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Assassinato de Gordon Church) • Atualizado 2026-11-22</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
