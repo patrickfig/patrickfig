@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1988, Assassinato de Gordon Church.
+> Em 1943, Segunda Guerra Mundial: a Ópera Alemã de Berlim na Bismarckstraße no bairro de Charlottenburg em Berlim é destruída. Ela será reconstruída em 1961 e será chamada de Ópera Alemã de Berlim.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Assassinato de Gordon Church) • Atualizado 2026-11-22</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Ópera Alemã de Berlim) • Atualizado 2026-11-23</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
