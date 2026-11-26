@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1974, Assinatura, em Argel, entre Portugal e o MLSTP, de um acordo para a independência de São Tomé e Príncipe.
+> Em 2024, A Polícia Federal indicia o ex-presidente Jair Bolsonaro e mais 36 pessoas por tentativa de golpe de estado após sua derrota nas eleições presidenciais de 2022.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Argel) • Atualizado 2026-11-25</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Polícia Federal (Brasil)) • Atualizado 2026-11-26</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
