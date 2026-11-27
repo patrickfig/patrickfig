@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 2024, A Polícia Federal indicia o ex-presidente Jair Bolsonaro e mais 36 pessoas por tentativa de golpe de estado após sua derrota nas eleições presidenciais de 2022.
+> Em 395, Rufino, prefeito pretoriano do Oriente, é assassinado por mercenários godos sob o comando de Gainas.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Polícia Federal (Brasil)) • Atualizado 2026-11-26</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Rufino (cônsul)) • Atualizado 2026-11-27</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
