@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 395, Rufino, prefeito pretoriano do Oriente, é assassinado por mercenários godos sob o comando de Gainas.
+> Em 1987, O voo 295 da South African Airways cai no Oceano Índico, matando todas as 159 pessoas a bordo.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Rufino (cônsul)) • Atualizado 2026-11-27</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Voo South African Airways 295) • Atualizado 2026-11-28</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
