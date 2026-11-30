@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1986, Os militares do Suriname atacam a vila de Moiwana durante a Guerra Civil do Suriname, matando pelo menos 39 civis, principalmente mulheres e crianças.
+> Em 1942, Segunda Guerra Mundial: Batalha de Tassafaronga: Um esquadrão menor de contratorpedeiros da Marinha Imperial Japonesa liderado por Raizō Tanaka derrota uma força de cruzadores da Marinha dos EUA.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Suriname) • Atualizado 2026-11-29</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Batalha de Tassafaronga) • Atualizado 2026-11-30</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
