@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1942, Segunda Guerra Mundial: Batalha de Tassafaronga: Um esquadrão menor de contratorpedeiros da Marinha Imperial Japonesa liderado por Raizō Tanaka derrota uma força de cruzadores da Marinha dos EUA.
+> Em 1950, Guerra da Coreia: A Batalha do Rio Ch'ongch'on termina com uma vitória chinesa decisiva e as forças da ONU são completamente expulsas da Coreia do Norte.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Batalha de Tassafaronga) • Atualizado 2026-11-30</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Guerra da Coreia) • Atualizado 2026-12-02</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
