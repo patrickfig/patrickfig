@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1950, Guerra da Coreia: A Batalha do Rio Ch'ongch'on termina com uma vitória chinesa decisiva e as forças da ONU são completamente expulsas da Coreia do Norte.
+> Em 1938, Em Santiago do Chile é inaugurado o Estádio Nacional de Chile. É onde a Seleção Chilena de Futebol e o Club Universidad de Chile jogam como mandantes em jogos oficiais.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Guerra da Coreia) • Atualizado 2026-12-02</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Santiago (Chile)) • Atualizado 2026-12-03</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
