@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1938, Em Santiago do Chile é inaugurado o Estádio Nacional de Chile. É onde a Seleção Chilena de Futebol e o Club Universidad de Chile jogam como mandantes em jogos oficiais.
+> Em 1971, Guerra Indo-Paquistanesa de 1971: a Índia invade massivamente o leste do Paquistão.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Santiago (Chile)) • Atualizado 2026-12-03</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Guerra Indo-Paquistanesa de 1971) • Atualizado 2026-12-04</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
