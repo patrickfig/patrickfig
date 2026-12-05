@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1971, Guerra Indo-Paquistanesa de 1971: a Índia invade massivamente o leste do Paquistão.
+> Em 1936, A União Soviética adota uma nova constituição e a República Socialista Soviética Quirguiz é criada como uma República da União Soviética.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Guerra Indo-Paquistanesa de 1971) • Atualizado 2026-12-04</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Constituição soviética de 1936) • Atualizado 2026-12-05</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
