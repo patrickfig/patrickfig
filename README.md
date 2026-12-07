@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1904, Doutrina Monroe: O presidente dos Estados Unidos, Theodore Roosevelt, articula seu "Corolário" à Doutrina Monroe em que afirma que os Estados Unidos interviriam no Hemisfério Ocidental se os governos latino-americanos s…
+> Em 1971, O presidente do Paquistão, Yahya Khan, anuncia a formação de um governo de coalizão com Nurul Amin como primeiro-ministro e Zulfikar Ali Bhutto como vice-primeiro-ministro.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Doutrina Monroe) • Atualizado 2026-12-06</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Yahya Khan) • Atualizado 2026-12-07</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
