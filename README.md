@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1985, É criada a Associação Sul-Asiática para a Cooperação Regional, uma organização intergovernamental regional e união geopolítica no sul da Ásia.
+> Em 1984, Proibida a tortura, de acordo com a Convenção das Nações Unidas - Na atualização da convenção de Genebra pelo alto colegiado da ONU.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Associação Sul-Asiática para a Cooperação Regional) • Atualizado 2026-12-08</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Tortura) • Atualizado 2026-12-10</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
