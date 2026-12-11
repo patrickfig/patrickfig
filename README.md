@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1984, Proibida a tortura, de acordo com a Convenção das Nações Unidas - Na atualização da convenção de Genebra pelo alto colegiado da ONU.
+> Em 1931, Estatuto de Westminster: o Parlamento britânico estabelece a igualdade legislativa entre o Reino Unido e os Domínios da Comunidade das Nações - Austrália, Canadá, Terra Nova, Nova Zelândia, África do Sul e Irlanda.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Tortura) • Atualizado 2026-12-10</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Estatuto de Westminster) • Atualizado 2026-12-11</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
