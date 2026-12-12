@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1931, Estatuto de Westminster: o Parlamento britânico estabelece a igualdade legislativa entre o Reino Unido e os Domínios da Comunidade das Nações - Austrália, Canadá, Terra Nova, Nova Zelândia, África do Sul e Irlanda.
+> Em 1991, A Federação da Rússia retira-se do Tratado de Criação da União Soviética.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Estatuto de Westminster) • Atualizado 2026-12-11</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Rússia) • Atualizado 2026-12-12</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
