@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1941, O Holocausto na Ucrânia: as tropas alemãs assassinam mais de 15 000 judeus em Drobytsky Yar, uma ravina a sudeste da cidade de Carcóvia.
+> Em 1986, Jeltoqsan: Revoltas eclodem em Alma-Ata, República Socialista Soviética do Cazaquistão, em resposta à demissão do líder soviético Mikhail Gorbachev do cazaque étnico Dinmukhamed Kunaev, o Primeiro Secretário do Partido …
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Holocausto na Ucrânia) • Atualizado 2026-12-15</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Jeltoqsan) • Atualizado 2026-12-16</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
