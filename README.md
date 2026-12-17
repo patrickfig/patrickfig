@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1944, Segunda Guerra Mundial: a Batalha do Bulge começa com a ofensiva surpresa de três exércitos alemães pela floresta das Ardenas.
+> Em 1583, Guerra de Colônia na atual Alemanha: as forças sob o comando de Ernesto, Eleitor da Baviera derrotam as tropas de Gebardo, Senescal de Waldburg no Cerco de Godesberg.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Batalha das Ardenas) • Atualizado 2026-12-16</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Guerra de Colônia) • Atualizado 2026-12-17</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
