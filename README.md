@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1606, Os navios Susan Constant, Godspeed e Discovery partem da Inglaterra carregando colonos que fundaram, em Jamestown, a primeira das treze colônias que se tornaram os Estados Unidos.
+> Em 1977, Com a aprovação do Conselho de Estado, os dois maiores jornais da China, o Diário do Povo e o Diário de Guangming, publicam na íntegra pela primeira vez o Segundo Esquema de Simplificação de Caracteres Chineses.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Susan Constant) • Atualizado 2026-12-19</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Conselho de Estado da República Popular da China) • Atualizado 2026-12-20</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
