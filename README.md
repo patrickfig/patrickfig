@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 820, O imperador Leão V, o Armênio é assassinado na Santa Sofia em Constantinopla e é sucedido por Miguel II, o Amoriano.
+> Em 1724, J. S. Bach lidera a primeira apresentação de Gelobet seist du, Jesu Christ, BWV 91, em Leipzig, baseado no hino de Natal de Lutero de 1524.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Leão V, o Armênio) • Atualizado 2026-12-24</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Johann Sebastian Bach) • Atualizado 2026-12-25</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
