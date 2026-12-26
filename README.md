@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1724, J. S. Bach lidera a primeira apresentação de Gelobet seist du, Jesu Christ, BWV 91, em Leipzig, baseado no hino de Natal de Lutero de 1524.
+> Em 1944, Segunda Guerra Mundial: o Terceiro Exército de George S. Patton quebra o cerco imposto às forças americanas em Bastogne, na Bélgica.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Johann Sebastian Bach) • Atualizado 2026-12-25</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Exército Central dos Estados Unidos) • Atualizado 2026-12-26</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
