@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1944, Segunda Guerra Mundial: o Terceiro Exército de George S. Patton quebra o cerco imposto às forças americanas em Bastogne, na Bélgica.
+> Em 1939, Criado o Departamento de Imprensa e Propaganda (DIP), encarregado da censura no Estado Novo
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Exército Central dos Estados Unidos) • Atualizado 2026-12-26</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Departamento de Imprensa e Propaganda) • Atualizado 2026-12-27</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
