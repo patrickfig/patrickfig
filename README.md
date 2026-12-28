@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1939, Criado o Departamento de Imprensa e Propaganda (DIP), encarregado da censura no Estado Novo
+> Em 1768, Taksin é coroado rei da Tailândia e estabeleceu Thonburi como capital.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Departamento de Imprensa e Propaganda) • Atualizado 2026-12-27</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Taksin) • Atualizado 2026-12-28</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
