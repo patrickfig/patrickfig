@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 1768, Taksin é coroado rei da Tailândia e estabeleceu Thonburi como capital.
+> Em 2022, Morre Pelé, aos 82 anos de idade, vitimado por um câncer de cólon.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Taksin) • Atualizado 2026-12-28</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Pelé) • Atualizado 2026-12-29</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
