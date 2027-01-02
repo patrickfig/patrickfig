@@ -23,9 +23,9 @@ Crio conteúdo no youtube aqui
 🌱 Gosto de aprender coisas novas e curiosidades como por exemplo: 
 
 <!--CURIOSIDADE:START-->
-> Em 2011, Uma bomba explode quando cristãos coptas em Alexandria, Egito, iriam fazer a liturgia na igreja por ocasião do ano-novo, matando 23 pessoas e ferindo outras 97.
+> Em 2016, Arábia Saudita executa Nimr al-Nimr por seu papel nos protestos de 2011-12.
 
-<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Atentado de Alexandria em 2011) • Atualizado 2027-01-01</sub>
+<sub>Fonte: [Wikipedia (pt)](https://pt.wikipedia.org/wiki/Arábia Saudita) • Atualizado 2027-01-02</sub>
 <!--CURIOSIDADE:END-->
 
 <sub>Quer colocar isso no seu perfil também? Veja como funciona e copie o template: [Curiosidade do Dia no README](https://github.com/SEU-USUARIO/curiosidade-readme-template)</sub>
